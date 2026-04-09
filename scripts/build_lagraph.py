@@ -23,11 +23,12 @@ LAGRAPH_TARGETS = [
     'bfs_demo' + config.EXECUTABLE_EXT,
     'tc_demo' + config.EXECUTABLE_EXT,
     'gappagerank_demo' + config.EXECUTABLE_EXT,
-    'sssp_demo' + config.EXECUTABLE_EXT
+    'sssp_demo' + config.EXECUTABLE_EXT,
+    'mst_demo' + config.EXECUTABLE_EXT
 ]
 SUITESPARSE_GITHUB = 'https://github.com/DrTimothyAldenDavis/GraphBLAS'
 SUITESPRSE_BRANCH = 'v6.1.4'
-SUITESPRSE_PATH = config.DEPS / "graphblas"
+SUITESPRSE_PATH = config.DEPS / "GraphBLAS"
 
 
 def check_paths_exist(paths: List[str]) -> bool:
@@ -219,7 +220,7 @@ def main():
                         default=None,
                         help='Path to the GraphBLAS library: libgraphblas.(so|dylib|dll)')
     parser.add_argument('--lg',
-                        default=os.path.join(config.DEPS, 'lagraph'),
+                        default=os.path.join(config.DEPS, 'LAGraph'),
                         help='LaGraph source directory')
     parser.add_argument('--grb_url',
                         default=f'https://anaconda.org/conda-forge/graphblas/{DEFAULT_GRB_VERSION}/download/{CONDA_PLATFORM}/graphblas-{DEFAULT_GRB_VERSION}-{DEFAULT_CONDA_GRB_PACKAGE_HASH}_0.tar.bz2',

@@ -1,3 +1,4 @@
+
 import config
 import json
 
@@ -47,6 +48,7 @@ ALGORITHM_NAME_bfs = "bfs"
 ALGORITHM_NAME_sssp = "sssp"
 ALGORITHM_NAME_pr = "pr"
 ALGORITHM_NAME_tc = "tc"
+ALGORITHM_NAME_mst = "mst"
 
 GRAPH_NAME_coAuthorsCiteseer = 'coAuthorsCiteseer'
 GRAPH_NAME_mycielskian19 = 'mycielskian19'
@@ -63,6 +65,13 @@ GRAPH_NAME_indochina2004 = 'indochina-2004'
 GRAPH_NAME_rgg_n_2_23_s0 = 'rgg_n_2_23_s0'
 GRAPH_NAME_road_central = 'road_central'
 GRAPH_NAME_twitter7 = 'twitter7'
+GRAPH_NAME_1138_bus = '1138_bus'
+GRAPH_NAME_USAir97 = 'USAir97'
+GRAPH_NAME_illc1850 = 'illc1850'
+GRAPH_NAME_gre_1107 = 'gre_1107'
+GRAPH_NAME_dwt_1242 = 'dwt_1242'
+GRAPH_NAME_can_1054 = 'can_1054'
+GRAPH_NAME_bcsstk08 = 'bcsstk08'
 
 GRAPHS_NAMES_ALL = [
     GRAPH_NAME_coAuthorsCiteseer,
@@ -79,7 +88,14 @@ GRAPHS_NAMES_ALL = [
     GRAPH_NAME_indochina2004,
     GRAPH_NAME_rgg_n_2_23_s0,
     GRAPH_NAME_road_central,
-    GRAPH_NAME_twitter7
+    GRAPH_NAME_twitter7,
+    GRAPH_NAME_1138_bus,
+    GRAPH_NAME_USAir97,
+    GRAPH_NAME_illc1850,
+    GRAPH_NAME_gre_1107,
+    GRAPH_NAME_dwt_1242,
+    GRAPH_NAME_bcsstk08,
+    GRAPH_NAME_can_1054,
 ]
 
 GRAPHS_NAMES_SHORT = {
@@ -131,6 +147,14 @@ GRAPH_indochina2004 = Graph(GRAPH_NAME_indochina2004)
 GRAPH_rgg_n_2_23_s0 = Graph(GRAPH_NAME_rgg_n_2_23_s0)
 GRAPH_road_central = Graph(GRAPH_NAME_road_central)
 GRAPH_twitter7 = Graph(GRAPH_NAME_twitter7)
+GRAPH_1138_bus = Graph(GRAPH_NAME_1138_bus)
+GRAPH_USAir97 = Graph(GRAPH_NAME_USAir97)
+GRAPH_illc1850 = Graph(GRAPH_NAME_illc1850)
+GRAPH_gre_1107 = Graph(GRAPH_NAME_gre_1107)
+GRAPH_dwt_1242 = Graph(GRAPH_NAME_dwt_1242)
+GRAPH_bcsstk08 = Graph(GRAPH_NAME_bcsstk08)
+GRAPH_can_1054 = Graph(GRAPH_NAME_can_1054)
+
 
 GRAPHS_DATA = {
     GRAPH_NAME_coAuthorsCiteseer: GRAPH_coAuthorsCiteseer,
@@ -147,7 +171,8 @@ GRAPHS_DATA = {
     GRAPH_NAME_indochina2004: GRAPH_indochina2004,
     GRAPH_NAME_rgg_n_2_23_s0: GRAPH_rgg_n_2_23_s0,
     GRAPH_NAME_road_central: GRAPH_road_central,
-    GRAPH_NAME_twitter7: GRAPH_twitter7
+    GRAPH_NAME_twitter7: GRAPH_twitter7,
+    GRAPH_NAME_1138_bus: GRAPH_1138_bus
 }
 
 GRAPHS_BFS = [
@@ -209,17 +234,28 @@ GRAPHS_TC = [
     GRAPH_rgg_n_2_23_s0,
     GRAPH_road_central
 ]
+GRAPHS_MST = [
+    GRAPH_1138_bus,
+    GRAPH_USAir97,
+    GRAPH_illc1850,
+    GRAPH_gre_1107,
+    GRAPH_dwt_1242,
+    GRAPH_bcsstk08, 
+    GRAPH_can_1054
+]
 
 ALGORITHMS = [
     ALGORITHM_NAME_bfs,
     ALGORITHM_NAME_sssp,
     ALGORITHM_NAME_pr,
-    ALGORITHM_NAME_tc
+    ALGORITHM_NAME_tc,
+    ALGORITHM_NAME_mst,
 ]
 
 GRAPHS = {
     ALGORITHM_NAME_bfs: GRAPHS_BFS,
     ALGORITHM_NAME_sssp: GRAPHS_SSSP,
     ALGORITHM_NAME_pr: GRAPHS_PR,
-    ALGORITHM_NAME_tc: GRAPHS_TC
+    ALGORITHM_NAME_tc: GRAPHS_TC,
+    ALGORITHM_NAME_mst: GRAPHS_MST
 }

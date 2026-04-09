@@ -1,6 +1,141 @@
 {
   "graphs": [
     {
+      "source-file": "c-73.mtx",
+      "type": "real",
+      "size": "73 73 164",
+      "meta-info": {
+        "name": "c-73",
+        "description": "Cheskin 73-node problem"
+      },
+      "link": "https://sparse.tamu.edu/MM/Simon/c-73",
+      "deg-min": 1,
+      "deg-max": 7,
+      "deg-avg": 2.25,
+      "deg-sd": 1.48,
+      "deg-distribution": []
+    },
+      {
+      "source-file": "1138_bus.mtx",
+      "type": "real",
+      "size": "1138 1138 2596",
+      "meta-info": {
+        "name": "1138_bus",
+        "description": "S ADMITTANCE MATRIX 1138 BUS POWER SYSTEM, D.J.TYLAVSKY, JULY 1985"
+      },
+      "link": "https://sparse.tamu.edu/MM/HB/1138_bus",
+      "deg-min": 1,
+      "deg-max": 18,
+      "deg-avg": 2.28,
+      "deg-sd": 2.45,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "bcsstk08.mtx",
+      "type": "real",
+      "size": "1074 1074 10826",
+      "meta-info": {
+        "name": "bcsstk08",
+        "description": "STIFFNESS MATRIX, 1074 DEGREES OF FREEDOM"
+      },
+      "link": "https://sparse.tamu.edu/MM/HB/bcsstk08",
+      "deg-min": 1,
+      "deg-max": 32,
+      "deg-avg": 10.08,
+      "deg-sd": 5.67,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "can_1054.mtx",
+      "type": "real",
+      "size": "1054 1054 4262",
+      "meta-info": {
+        "name": "can_1054",
+        "description": "CONNECTIVITY TABLE OF A 1054 BUS POWER SYSTEM"
+      },
+      "link": "https://sparse.tamu.edu/MM/HB/can_1054",
+      "deg-min": 1,
+      "deg-max": 15,
+      "deg-avg": 4.04,
+      "deg-sd": 2.34,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "dwt_1242.mtx",
+      "type": "real",
+      "size": "1242 1242 10531",
+      "meta-info": {
+        "name": "dwt_1242",
+        "description": "DYNAMIC TEST MATRIX, D. J. TYLAVSKY"
+      },
+      "link": "https://sparse.tamu.edu/MM/GHS_indef/dwt_1242",
+      "deg-min": 1,
+      "deg-max": 28,
+      "deg-avg": 8.48,
+      "deg-sd": 4.56,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "gre_1107.mtx",
+      "type": "real",
+      "size": "1107 1107 5664",
+      "meta-info": {
+        "name": "gre_1107",
+        "description": "GREAT BRITAIN ROAD NETWORK"
+      },
+      "link": "https://sparse.tamu.edu/MM/GHS_indef/gre_1107",
+      "deg-min": 1,
+      "deg-max": 12,
+      "deg-avg": 5.12,
+      "deg-sd": 2.89,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "illc1850.mtx",
+      "type": "real",
+      "size": "1850 1850 8636",
+      "meta-info": {
+        "name": "illc1850",
+        "description": "ILLINOIS POWER COMPANY NETWORK"
+      },
+      "link": "https://sparse.tamu.edu/MM/Illinois/illc1850",
+      "deg-min": 1,
+      "deg-max": 20,
+      "deg-avg": 4.67,
+      "deg-sd": 3.12,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "USAir97.mtx",
+      "type": "real",
+      "size": "332 332 2126",
+      "meta-info": {
+        "name": "USAir97",
+        "description": "US AIRLINE NETWORK (1997)"
+      },
+      "link": "https://sparse.tamu.edu/MM/Pajek/USAir97",
+      "deg-min": 1,
+      "deg-max": 139,
+      "deg-avg": 6.40,
+      "deg-sd": 12.89,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "1138_bus.mtx",
+      "type": "real",
+      "size": "1138 1138 2596",
+      "meta-info": {
+        "name": "1138_bus",
+        "description": "S ADMITTANCE MATRIX 1138 BUS POWER SYSTEM, D.J.TYLAVSKY, JULY 1985"
+      },
+      "link": "https://sparse.tamu.edu/MM/HB/1138_bus",
+      "deg-min": 1,
+      "deg-max": 18,
+      "deg-avg": 2.28,
+      "deg-sd": 2.45,
+      "deg-distribution": []
+    },
+    {
       "meta-info": "<none>",
       "link": "http://sparse.tamu.edu/LAW/amazon-2008",
       "source-file": "amazon-2008.mtx",
