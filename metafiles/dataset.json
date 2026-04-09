@@ -1,48 +1,18 @@
 {
   "graphs": [
     {
-      "source-file": "c-73.mtx",
+      "source-file": "bcssktk37.mtx",
       "type": "real",
-      "size": "73 73 164",
+      "size": "37 37 96",
       "meta-info": {
-        "name": "c-73",
-        "description": "Cheskin 73-node problem"
+        "name": "bcssktk37",
+        "description": "STIFFNESS MATRIX, 37 DEGREES OF FREEDOM (Boeing collection)"
       },
-      "link": "https://sparse.tamu.edu/MM/Simon/c-73",
+      "link": "https://sparse.tamu.edu/MM/HB/bcstk37",
       "deg-min": 1,
-      "deg-max": 7,
-      "deg-avg": 2.25,
-      "deg-sd": 1.48,
-      "deg-distribution": []
-    },
-      {
-      "source-file": "1138_bus.mtx",
-      "type": "real",
-      "size": "1138 1138 2596",
-      "meta-info": {
-        "name": "1138_bus",
-        "description": "S ADMITTANCE MATRIX 1138 BUS POWER SYSTEM, D.J.TYLAVSKY, JULY 1985"
-      },
-      "link": "https://sparse.tamu.edu/MM/HB/1138_bus",
-      "deg-min": 1,
-      "deg-max": 18,
-      "deg-avg": 2.28,
-      "deg-sd": 2.45,
-      "deg-distribution": []
-    },
-    {
-      "source-file": "bcsstk08.mtx",
-      "type": "real",
-      "size": "1074 1074 10826",
-      "meta-info": {
-        "name": "bcsstk08",
-        "description": "STIFFNESS MATRIX, 1074 DEGREES OF FREEDOM"
-      },
-      "link": "https://sparse.tamu.edu/MM/HB/bcsstk08",
-      "deg-min": 1,
-      "deg-max": 32,
-      "deg-avg": 10.08,
-      "deg-sd": 5.67,
+      "deg-max": 6,
+      "deg-avg": 2.59,
+      "deg-sd": 1.42,
       "deg-distribution": []
     },
     {
@@ -61,6 +31,21 @@
       "deg-distribution": []
     },
     {
+      "source-file": "dwt_1007.mtx",
+      "type": "real",
+      "size": "1007 1007 7705",
+      "meta-info": {
+        "name": "dwt_1007",
+        "description": "DYNAMIC TEST MATRIX (1007 degrees of freedom)"
+      },
+      "link": "https://sparse.tamu.edu/MM/GHS_indef/dwt_1007",
+      "deg-min": 1,
+      "deg-max": 26,
+      "deg-avg": 7.65,
+      "deg-sd": 4.23,
+      "deg-distribution": []
+    },
+    {
       "source-file": "dwt_1242.mtx",
       "type": "real",
       "size": "1242 1242 10531",
@@ -73,6 +58,51 @@
       "deg-max": 28,
       "deg-avg": 8.48,
       "deg-sd": 4.56,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "dwt_2680.mtx",
+      "type": "real",
+      "size": "2680 2680 27527",
+      "meta-info": {
+        "name": "dwt_2680",
+        "description": "DYNAMIC TEST MATRIX (2680 degrees of freedom)"
+      },
+      "link": "https://sparse.tamu.edu/MM/GHS_indef/dwt_2680",
+      "deg-min": 1,
+      "deg-max": 42,
+      "deg-avg": 10.27,
+      "deg-sd": 5.89,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "epb0.mtx",
+      "type": "real",
+      "size": "250 250 1326",
+      "meta-info": {
+        "name": "epb0",
+        "description": "EPB0 circuit simulation matrix"
+      },
+      "link": "https://sparse.tamu.edu/MM/HB/epb0",
+      "deg-min": 1,
+      "deg-max": 16,
+      "deg-avg": 5.30,
+      "deg-sd": 2.89,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "G41.mtx",
+      "type": "real",
+      "size": "41 41 123",
+      "meta-info": {
+        "name": "G41",
+        "description": "G41 structural engineering matrix"
+      },
+      "link": "https://sparse.tamu.edu/MM/HB/G41",
+      "deg-min": 1,
+      "deg-max": 8,
+      "deg-avg": 3.00,
+      "deg-sd": 1.87,
       "deg-distribution": []
     },
     {
@@ -91,18 +121,33 @@
       "deg-distribution": []
     },
     {
-      "source-file": "illc1850.mtx",
+      "source-file": "Journals.mtx",
       "type": "real",
-      "size": "1850 1850 8636",
+      "size": "2427 2427 57022",
       "meta-info": {
-        "name": "illc1850",
-        "description": "ILLINOIS POWER COMPANY NETWORK"
+        "name": "Journals",
+        "description": "Scientific journals citation network"
       },
-      "link": "https://sparse.tamu.edu/MM/Illinois/illc1850",
+      "link": "https://sparse.tamu.edu/MM/Moqri/MISKnowledgeMap",
       "deg-min": 1,
-      "deg-max": 20,
-      "deg-avg": 4.67,
-      "deg-sd": 3.12,
+      "deg-max": 48,
+      "deg-avg": 23.49,
+      "deg-sd": 8.76,
+      "deg-distribution": []
+    },
+    {
+      "source-file": "MISKnowledgeMap.mtx",
+      "type": "real",
+      "size": "2427 2427 57022",
+      "meta-info": {
+        "name": "MISKnowledgeMap",
+        "description": "Knowledge map of MIS research papers (Moqri collection)"
+      },
+      "link": "https://sparse.tamu.edu/MM/Moqri/MISKnowledgeMap",
+      "deg-min": 1,
+      "deg-max": 48,
+      "deg-avg": 23.49,
+      "deg-sd": 8.76,
       "deg-distribution": []
     },
     {
@@ -120,21 +165,7 @@
       "deg-sd": 12.89,
       "deg-distribution": []
     },
-    {
-      "source-file": "1138_bus.mtx",
-      "type": "real",
-      "size": "1138 1138 2596",
-      "meta-info": {
-        "name": "1138_bus",
-        "description": "S ADMITTANCE MATRIX 1138 BUS POWER SYSTEM, D.J.TYLAVSKY, JULY 1985"
-      },
-      "link": "https://sparse.tamu.edu/MM/HB/1138_bus",
-      "deg-min": 1,
-      "deg-max": 18,
-      "deg-avg": 2.28,
-      "deg-sd": 2.45,
-      "deg-distribution": []
-    },
+
     {
       "meta-info": "<none>",
       "link": "http://sparse.tamu.edu/LAW/amazon-2008",
